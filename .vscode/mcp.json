@@ -1,0 +1,10 @@
+{
+  "servers": {
+    "matched-resume": {
+      "type": "stdio",
+      "command": "npm",
+      "args": ["run", "server:dev"]
+    }
+  },
+  "inputs": []
+}

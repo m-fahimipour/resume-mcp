@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true,
+    "target": "esnext",
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "noUncheckedSideEffectImports": true,
+    "allowSyntheticDefaultImports": true,
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    "baseUrl": "./src",
+    // File Layout
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    "paths": {
+      "~/*": ["./*"]
+    }
+  },
+
+  "include": ["src"],
+  "exclude": ["node_modules"]
+}
